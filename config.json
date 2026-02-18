@@ -1,0 +1,19 @@
+{
+  "weather": {
+    "provider": "OpenWeatherMap",
+    "api_key": {"API_KEYINIZI_GIRIN"},
+    "current_endpoint": "http://api.openweathermap.org/data/2.5/weather",
+    "forecast_endpoint": "http://api.openweathermap.org/data/2.5/forecast",
+    "units": "metric",
+    "lang": "tr"
+  },
+    "openrouteservice": {
+        "api_key": {"API_KEYINIZI_GIRIN"},
+        "directions_endpoint": "https://api.openrouteservice.org/v2/directions/driving-car",
+        "geocoding_endpoint": "https://nominatim.openstreetmap.org/search"
+    },
+    "newsapi": {
+        "api_key": {"API_KEYINIZI_GIRIN"},
+        "top_headlines_endpoint": "https://newsapi.org/v2/top-headlines"
+    }
+}
